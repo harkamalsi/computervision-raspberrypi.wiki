@@ -1,0 +1,1 @@
+Tbd. Hvor mange lag? hva slags størrelse filtre? Hva slags input? Hva slags output?
